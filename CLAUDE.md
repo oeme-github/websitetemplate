@@ -192,6 +192,7 @@ gegenstandslos und entfällt).
 - @DESIGN_PATTERN.md — Design-Patterns im Code
 - @REVIEW_CHECKLIST.md — Code-Review-Checkliste
 - @SECURITY_APPENDIX.md — Security-Implementierungsdetails
+- @~/git_repos/dev-notes/STANDARDS-BETRIEB.md — Deployment, Betrieb und §3a (Projekte mit laufenden Instanzen)
 - @~/git_repos/dev-notes/STANDARDS.md — verbindlicher, projektübergreifender Arbeitsablauf
   (Hub-Regelwerk; externer Import außerhalb dieses Projekts — Claude Code zeigt beim allerersten
   Laden einen einmaligen Genehmigungsdialog, danach automatisch)
